@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Notes & references',
+    'index_hint' => 'Title is assigned automatically when you save (Reference #id).',
+    'field_title' => 'Title',
+    'field_body' => 'Content',
+    'field_source' => 'Source',
+    'title_readonly_create' => 'Title (automatic after save)',
+    'title_help_create' => 'The title is generated automatically, for example: Reference #12.',
+    'auto_title' => 'Reference #:id',
+    'pdf' => 'Download PDF',
+    'email_heading' => 'Send by email',
+    'email_to' => 'Recipient email',
+    'email_message' => 'Message (optional)',
+    'email_send' => 'Send email',
+    'email_sent' => 'Email sent with PDF attachment.',
+    'email_subject' => 'Reference #:id',
+    'pdf_created_at' => 'Created',
+    'pdf_author' => 'Author',
+    'column_author' => 'Author',
+    'column_created' => 'Created',
+    'email_attachment_intro' => 'Please find the reference note attached as a PDF.',
+    'pdf_failed' => 'Could not generate the PDF. Check storage/logs and PHP extensions (mbstring, gd).',
+];

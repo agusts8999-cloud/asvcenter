@@ -1,0 +1,25 @@
+<?php
+
+return [
+    'title' => 'Catatan & referensi',
+    'index_hint' => 'Judul diisi otomatis saat menyimpan (Referensi #id).',
+    'field_title' => 'Judul',
+    'field_body' => 'Isi',
+    'field_source' => 'Sumber',
+    'title_readonly_create' => 'Judul (otomatis setelah simpan)',
+    'title_help_create' => 'Judul dibuat otomatis, misalnya: Referensi #12.',
+    'auto_title' => 'Referensi #:id',
+    'pdf' => 'Unduh PDF',
+    'email_heading' => 'Kirim lewat email',
+    'email_to' => 'Email penerima',
+    'email_message' => 'Pesan (opsional)',
+    'email_send' => 'Kirim email',
+    'email_sent' => 'Email terkirim dengan lampiran PDF.',
+    'email_subject' => 'Referensi #:id',
+    'pdf_created_at' => 'Dibuat',
+    'pdf_author' => 'Penulis',
+    'column_author' => 'Penulis',
+    'column_created' => 'Dibuat',
+    'email_attachment_intro' => 'Catatan referensi dilampirkan sebagai berkas PDF.',
+    'pdf_failed' => 'Gagal membuat PDF. Periksa storage/logs dan ekstensi PHP (mbstring, gd).',
+];
